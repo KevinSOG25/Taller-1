@@ -1,0 +1,13 @@
+tipo:Extra:9500:100.0
+tipo:Corriente:9000:100.0
+tipo:Premium:11000:70.0
+tipo:Ultra:10000:80.0
+surtidor:Sebastian:Extra:0.0:Corriente:0.0:Premium:0.0:Ultra:0.0
+surtidor:Maria:Extra:0.0:Corriente:0.0:Premium:0.0:Ultra:0.0
+surtidor:Santiago:Extra:0.0:Corriente:0.0:Premium:0.0:Ultra:0.0
+surtidor:Nicolas:Extra:0.0:Corriente:0.0:Premium:0.0:Ultra:0.0
+empleado:Santiago:0
+empleado:Juan:0
+empleado:Maria:0
+empleado:Nicolas:0
+empleado:Sebastian:0
